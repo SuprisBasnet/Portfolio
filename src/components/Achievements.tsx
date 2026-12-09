@@ -11,6 +11,12 @@ interface Achievement {
 
 const ACHIEVEMENTS: Achievement[] = [
   {
+    id: 'hong-kong-ai-summit-build-across-2026',
+    title: 'Hong Kong AI Summit: BUILD ACROSS Hackathon',
+    detail: 'Hackathon participation and project recognition',
+    date: '2026',
+  },
+  {
     id: 'principal-2025',
     title: "Principal's Honour List",
     detail: 'HKU SPACE Community College · academic recognition.',
